@@ -1,0 +1,8 @@
+keywords are reserved word i python 
+
+
+and , else ,in , return , as , except , is ,True , assert , except , is 
+true , assert , finnally , lambda,
+try , breck , false , nonlocal , with , class , for ,none ,
+while, continue , globsl ,or , del , if ,pass , elif , 
+import , raise
